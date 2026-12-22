@@ -25,4 +25,6 @@ void main() {
 		palabra = IO.readln("Suministre otra palabra, por favor ");
 	}
 	
+	IO.println("Resultado; " + s);
+	
 }
